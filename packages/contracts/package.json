@@ -1,0 +1,21 @@
+{
+  "name": "@numlabs/contracts",
+  "version": "0.1.0",
+  "description": "Solidity starter for contracts that accept ML-DSA (FIPS 204) signatures.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test nodejs",
+    "gas": "hardhat run scripts/gas-report.ts",
+    "generate": "node scripts/gen-keccak.mjs"
+  },
+  "devDependencies": {
+    "@noble/post-quantum": "^0.7.1",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@numlabs/sdk": "0.1.0",
+    "hardhat": "^3.24.0",
+    "viem": "^2.58.10"
+  }
+}

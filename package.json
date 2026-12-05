@@ -1,0 +1,14 @@
+{
+  "name": "numlabs",
+  "private": true,
+  "license": "Apache-2.0",
+  "workspaces": [
+    "packages/sdk",
+    "packages/adk",
+    "packages/contracts"
+  ],
+  "scripts": {
+    "build": "npm run build -w @numlabs/sdk && npm run build -w @numlabs/adk",
+    "test": "npm test -w @numlabs/sdk && npm test -w @numlabs/adk && npm test -w @numlabs/contracts"
+  }
+}

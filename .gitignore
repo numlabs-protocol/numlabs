@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env*
+.DS_Store
+.claude/
+
+# Hardhat
+packages/contracts/artifacts/
+packages/contracts/cache/
+packages/contracts/types/
+
+# Numlabs ADK local keystore (secret keys)
+.numlabs/
